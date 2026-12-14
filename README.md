@@ -1,3 +1,5 @@
+This repository is no longer actively maintained.
+
 # Conway's Game of Life — LilyGo T-Display-S3
 
 A self-evolving Conway's Game of Life running on the LilyGo T-Display-S3, featuring a Genetic Algorithm that learns over time, and a two-team battle mode where colonies fight for territory.
